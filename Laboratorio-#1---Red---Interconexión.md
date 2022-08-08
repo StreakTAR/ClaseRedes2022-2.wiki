@@ -25,6 +25,16 @@ Su espacio de trabajo tuvo que quedar algo parecido a lo siguiente:
 ![image](https://user-images.githubusercontent.com/110574054/183515379-5dbc503b-3dc2-4d47-ac94-4e10ec1438a7.png)
 <br><br>
 ### Segunda Parte (Conexión De Cables Entre Dispositivos)
+Para finalizar este paso continuaremos a conectar los dispositivos. Para escoger el cable correspondiente iremos a la misma parte inferior izquierda y escogeremos la opción [Connections]:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183518338-5b5eca23-4877-40cb-a070-cc41d149d99f.png)
+<br><br>
+La "PC0" necesitará un cable "Copper Straight-Through" para conectarse al enrutador inalámbrico. Seleccione el cable "Copper Straight-Through" en el cuadro de selección de dispositivos, conéctelo a la interfaz "FastEthernet0" de la "PC0" y a la interfaz "Ethernet 1" del "Wireless Router0".
+<br>
+El "Wireless Router0" necesitará un cable "Copper Straight-Through" para conectarse al "Cable Modem0". Seleccione el cable "Copper Straight-Through" en el cuadro de selección de dispositivo, conéctelo a la interfaz de Internet del "Wireless Router0" y la interfaz del "Port1" del "Cable Modem0".
+<br>
+El "Cable Modem0" necesitará un cable "coaxial" para conectarse a la "Cloud0". Seleccione el cable "coaxial" en el cuadro de selección de dispositivo y conéctelo a la interfaz del "Port0" del módem por cable y la interfaz "coaxial" de "Cloud0".
+<br><br>
 
 
 
