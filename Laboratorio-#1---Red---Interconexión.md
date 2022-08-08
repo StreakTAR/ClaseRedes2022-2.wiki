@@ -39,7 +39,7 @@ La "Cloud0" necesitará un cable "Copper Straight-Through" para conectarse al "S
 <br><br>
 Finalmente su espacio de trabajo se vera de la siguiente manera:
 <br><br>
-![image](https://user-images.githubusercontent.com/110574054/183520821-21411e2b-c943-4c98-bc2b-cbdf46447d45.png)
+![image](https://user-images.githubusercontent.com/110574054/183520929-2552b884-fd61-43be-805d-8f9579282b04.png)
 <br><br>
 
 
