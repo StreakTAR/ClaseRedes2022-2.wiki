@@ -110,4 +110,6 @@ En la ventana "IP Configuration", seleccione el botón "DCHP" como se muestra en
 Haga clic en el icono "Command Prompt". Verifique que la PC haya recibido una dirección IPv4 emitiendo el comando "ipconfig" desde "Command", como se muestra en la imagen. La "PC0" debe recibir una dirección IPv4 en el rango 192.168.0.x.
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183528963-80d97e01-5c0c-4105-8fbd-81b265e491ce.png)
-
+<br><br>
+### Cuarta Parte (Configurar "Cloud0")
+Haga clic en el ícono "Cloud0" y luego haga clic en la pestaña "Physical". El dispositivo necesitará un módulo que aún no está instalado. El PT-CLOUD-NM-1CFE que es para una conexión de cable Ethernet. Apague el dispositivo haciendo clic en el botón de encendido y arrastre el módulo a un puerto de módulo vacío y luego vuelva a encender el dispositivo.
