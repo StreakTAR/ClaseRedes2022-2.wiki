@@ -41,6 +41,23 @@ Finalmente su espacio de trabajo se vera de la siguiente manera:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183520929-2552b884-fd61-43be-805d-8f9579282b04.png)
 <br><br>
+## Paso 2 (Configurar los [Network Devices])
+En este paso procederemos a configurar los dispositivos para que estos puedan acceder correctamente a internet y tengan su respectiva IP.
+<br><br>
+### Primera Parte (Configurar "Wireless router0")
+Empezaremos creando la red inalámbrica. De este modo aquellos dispositivos que tengan una tarjeta de red inalámbrica se podrán conectar a internet.
+<br><br>
+Haga clic en el icono del "Wireless Router0" en su espacio de trabajo para abrir la ventana de configuración del dispositivo.
+<br><br>
+En la ventana de configuración del dispositivo, haga clic en la pestaña "GUI" en la parte superior izquierda para ver las opciones de configuración del "Wireless Router0".
+<br><br>
+A continuación, haga clic en la pestaña "Wireless" en la GUI para ver la configuración inalámbrica. Para una configuración mas sencilla desactive las otras dos redes de 5Ghz. Al tenerlas desactivadas cambie el nombre de la red 2.4Ghz (SSID), escriba el nombre que desee. Para guardar sus cambios vaya al final de la pagina y oprima el botón "Save Settings".
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183522998-d306f44e-ebe9-4421-b1d8-8e7a97a24ba3.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183523365-c67ac01c-2cd9-4228-89d5-d4eb45bc42e9.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183523407-c02a96d4-5863-4483-9af7-ec40d25bf7c0.png)
 
 
 
