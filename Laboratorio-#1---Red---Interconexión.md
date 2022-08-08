@@ -3,6 +3,8 @@
 ## Paso 1 (Construir la tipología)
 En este laboratorio se usara la aplicación descargable de Cisco Packet Tracer (CPT).
 <br><br>
-Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara diferentes dispositivos para colocar en su espacio de trabajo como puede ver a continuacion:
-<br>
+Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara diferentes dispositivos para colocar en su espacio de trabajo como puede ver a continuación:
+<br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183511495-44e0af8c-bb12-4bc2-8e2e-0a0b2a392798.png)
+<br><br>
+Luego, seleccione la opción [End Devices] y escoja los siguientes dispositivos: 
