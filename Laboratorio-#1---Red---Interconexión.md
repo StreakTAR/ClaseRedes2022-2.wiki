@@ -36,6 +36,12 @@ El "Wireless Router0" necesitará un cable "Copper Straight-Through" para conect
 El "Cable Modem0" necesitará un cable "coaxial" para conectarse a la "Cloud0". Seleccione el cable "coaxial" en el cuadro de selección de dispositivo y conéctelo a la interfaz del "Port0" del módem por cable y la interfaz "coaxial" de "Cloud0".
 <br><br>
 La "Cloud0" necesitará un cable "Copper Straight-Through" para conectarse al "Server0". Seleccione el cable "Copper Straight-Through" en el cuadro de selección de dispositivos, conéctelo a la interfaz "Ethernet" de la "Cloud0" y la interfaz "FastEthernet0" del "Server0".
+<br><br>
+Finalmente su espacio de trabajo se vera de la siguiente manera:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183520821-21411e2b-c943-4c98-bc2b-cbdf46447d45.png)
+<br><br>
+
 
 
 
