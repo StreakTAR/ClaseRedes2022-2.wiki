@@ -53,7 +53,7 @@ En la ventana de configuración del dispositivo, haga clic en la pestaña "GUI" 
 <br><br>
 A continuación, haga clic en la pestaña "Wireless" en la GUI para ver la configuración inalámbrica. Para una configuración mas sencilla desactive las otras dos redes de 5Ghz. Al tenerlas desactivadas cambie el nombre de la red 2.4Ghz (SSID), escriba el nombre que desee. Para guardar sus cambios vaya al final de la pagina y oprima el botón "Save Settings".
 <br><br>
-![image](https://user-images.githubusercontent.com/110574054/183522998-d306f44e-ebe9-4421-b1d8-8e7a97a24ba3.png)
+![image](https://user-images.githubusercontent.com/110574054/183523585-021753e8-cbdf-4b4f-b534-6c60333ed75d.png)
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183523365-c67ac01c-2cd9-4228-89d5-d4eb45bc42e9.png)
 <br><br>
