@@ -58,6 +58,12 @@ A continuación, haga clic en la pestaña "Wireless" en la GUI para ver la confi
 ![image](https://user-images.githubusercontent.com/110574054/183523365-c67ac01c-2cd9-4228-89d5-d4eb45bc42e9.png)
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183523407-c02a96d4-5863-4483-9af7-ec40d25bf7c0.png)
+<br><br>
+Luego para configurar la conexión a internet en el "Wireless Router0":
+<br><br>
+Haga clic en la pestaña "Setup" en la GUI del "Wireless Router0".
+<br>
+En la configuración del "DHCP Server", verifique que el botón "Enabled" esté seleccionado y configure la dirección "Static DNS 1" como 208.67.220.220 como se muestra en la siguiente imagen.
 
 
 
