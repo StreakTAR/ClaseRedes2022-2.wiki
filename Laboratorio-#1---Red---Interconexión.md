@@ -63,13 +63,29 @@ Luego para configurar la conexión a internet en el "Wireless Router0":
 <br><br>
 Haga clic en la pestaña "Setup" en la GUI del "Wireless Router0".
 <br><br>
-En la configuración del "DHCP Server", verifique que el botón "Enabled" esté seleccionado y configure la dirección "Static DNS 1" como 208.67.220.220 como se muestra en la siguiente imagen, para guardar los cambios vaya al final de la pagina y oprima el botón "Save Settings".
+En la "DHCP Server Settings", verifique que el botón "Enabled" esté seleccionado y configure la dirección "Static DNS 1" como 208.67.220.220 como se muestra en la siguiente imagen, para guardar los cambios vaya al final de la pagina y oprima el botón "Save Settings".
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183524958-d3e19354-a051-435b-a266-d28a5d9cee8a.png)
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183525111-341c7541-8f05-4dbb-aba5-27bf06df2741.png)
 <br><br>
 ### Segunda Parte (Configurar la "Laptop0")
+En esta parte configuraremos la "Laptop0" para que pueda acceder inalámbricamente al "Wireless Router0".
+<br><br>
+Haga clic en el icono de la "Laptop0", en las ventanas de configuración de la "Laptop0", seleccione la pestaña "Physical".
+<br><br>
+En la pestaña "Physical", deberá quitar el módulo de Ethernet y reemplazarlo con el módulo inalámbrico "WPC300N".
+<br><br>
+Para hacer esto, primero apague la "Laptop0" haciendo clic en el botón de encendido en el costado izquierdo de la "Laptop0". Luego quite el módulo de Ethernet actualmente instalado haciendo clic en el modulo y arrastrándolo al panel "Modules" a la izquierda de la ventana de la "Laptop0". Luego, instale el módulo Wireless WPC300N haciendo clic en él y arrastrándolo al puerto del módulo vacío en el costado de la "Laptop0". Vuelva a encender la computadora portátil haciendo clic nuevamente en el botón de encendido de la "Laptop0".
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183526464-890228ae-d575-4b17-a3c7-49f732230468.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183526520-cb6484f1-9780-4e1d-ac18-b0e33a5f9a7a.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183526576-f3b05dde-bb04-4f26-9e96-5f767353e860.png)
+<br><br>
+Con el módulo inalámbrico instalado, la siguiente tarea es conectar la computadora portátil a la red inalámbrica.
+<br><br>
 
 
 
