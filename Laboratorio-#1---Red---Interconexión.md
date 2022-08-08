@@ -7,4 +7,8 @@ Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara los difere
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183511495-44e0af8c-bb12-4bc2-8e2e-0a0b2a392798.png)
 <br><br>
-Luego, seleccione la opción [End Devices] y escoja los siguientes dispositivos: 
+A continuacion, seleccione la opción [End Devices] y escoja los dispositivos PC, Laptop y Server: 
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183512876-c9dca01a-2c76-4dd9-9073-cbff9d762e0b.png)
+<br><br>
+
