@@ -23,7 +23,8 @@ Y finalmente para escoger el Home Router seleccione la opción [Network Devices]
 Su espacio de trabajo tuvo que quedar algo parecido a lo siguiente:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183515379-5dbc503b-3dc2-4d47-ac94-4e10ec1438a7.png)
-
+<br><br>
+### Segunda Parte (Conexión De Cables Entre Dispositivos)
 
 
 
