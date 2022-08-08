@@ -18,6 +18,11 @@ Para seleccionar el Cable Modem y la PT-Cloud vaya a la opción [Network Devices
 Y finalmente para escoger el Home Router seleccione la opción [Network Devices] y posteriormente [Wireless Devices]:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183514695-43329529-b8e1-4146-ae0f-f18df401e4d6.png)
+<br><br>
+Su espacio de trabajo tuvo que quedar algo parecido a lo siguiente:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183515379-5dbc503b-3dc2-4d47-ac94-4e10ec1438a7.png)
+
 
 
 
