@@ -127,5 +127,18 @@ Haga clic en la pestaña "Config" en la ventana de "Cloud0". Luego, Haga clic en
 En el panel izquierdo, haga clic en "Cable" el cual queda debajo de la pestaña "CONNECTIONS". En el primer cuadro desplegable, elija "Coaxial7" y en el segundo cuadro desplegable, elija "Ethernet6". A continuación, haga clic en el botón "Add" para agregarlos como puerto de origen y puerto de destino, como se muestra en la siguiente imagen. 
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183532054-56cc3e0f-b794-4fb1-ad1a-ce589c1d5299.png)
- 
+### Quinta Parte (Configuración "Server0")
+Configuraremos "Server0" como un servidor DHCP.
+<br><br>
+Haga clic en el icono "Server0" y seleccione la pestaña "Services". Seleccione "DHCP" de la lista de "SERVICES" en el panel izquierdo.
+<br><br>
+En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra en la imagen con los siguientes ajustes.
+<br><br>
+* Haga clic en "On" para activar el servicio DCHP.
+* Pool Name: DHCPpool
+* Default Gateway: 208.67.220.220
+* DNS Server: 208.67.220.220
+* Starting IP Adress: 208.67.220.1
+* Subnet Mask: 255.255.255.0
+* Maximum Number of Users: 50
 
