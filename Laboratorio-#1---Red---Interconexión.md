@@ -3,7 +3,7 @@
 ## Paso 1 (Construir la tipología)
 En este laboratorio se usara la aplicación descargable de Cisco Packet Tracer (CPT). De igual manera se hará uso de los dispositivos como: PC, Laptop, Home Router, Cable Modem, PT-Cloud y Server para hacer la simulación de manera correcta.
 <br><br>
-Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara diferentes dispositivos para colocar en su espacio de trabajo como puede ver a continuación:
+Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara los diferentes dispositivos para colocar en su espacio de trabajo como puede ver a continuación:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183511495-44e0af8c-bb12-4bc2-8e2e-0a0b2a392798.png)
 <br><br>
