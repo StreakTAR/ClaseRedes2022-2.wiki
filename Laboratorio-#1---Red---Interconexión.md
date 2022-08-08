@@ -94,8 +94,20 @@ Una vez que la configuración del "Wireless-N" esté visible, seleccione la pest
 <br><br>
 Seleccione la red y haga clic en la pestaña "Connect" que se encuentra debajo de "Site Information".
 <br><br>
-
-
-
-
+Su espacio de trabajo ahora se ve de la siguiente manera:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183527689-7005b412-13fd-4b07-9543-57afe3716102.png)
+<br><br>
+### Tercera Parte (Configurar "PC0")
+Seguiremos con la configuración alámbrica del "PC0" para que este pueda recibir su DHCP y posteriormente tener su dirección IP.
+<br><br>
+Haga clic en el ícono de "PC0" y seleccione la pestaña "Desktop" y luego el ícono de "IP Configuration".
+<br><br>
+En la ventana "IP Configuration", seleccione el botón "DCHP" como se muestra en la imagen para que la "PC0" use DCHP para recibir una dirección IPv4 del "Wireless Router0". Cierre la ventana de "IP Configuration".
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183528499-c586e2de-bc62-4f32-ab8e-3c2a77c687aa.png)
+<br><br>
+Haga clic en el icono "Command Prompt". Verifique que la PC haya recibido una dirección IPv4 emitiendo el comando "ipconfig" desde "Command", como se muestra en la imagen. La "PC0" debe recibir una dirección IPv4 en el rango 192.168.0.x.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183528963-80d97e01-5c0c-4105-8fbd-81b265e491ce.png)
 
