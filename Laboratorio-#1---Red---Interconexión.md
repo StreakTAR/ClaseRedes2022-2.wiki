@@ -86,8 +86,14 @@ Para hacer esto, primero apague la "Laptop0" haciendo clic en el botón de encen
 <br><br>
 Con el módulo inalámbrico instalado, la siguiente tarea es conectar la computadora portátil a la red inalámbrica.
 <br><br>
-
-
+Haga clic en la pestaña "Desktop" en la parte superior de la ventana de configuración de la "Laptop0" y seleccione el icono "PC Wireless".
+<br><br>
+Una vez que la configuración del "Wireless-N" esté visible, seleccione la pestaña "Connect". La red inalámbrica "Casa 2.4Ghz" debe estar visible en la lista de redes inalámbricas como se muestra en la imagen.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183527227-4699f1cf-34fd-4f3f-bb98-ac64c0a2ee43.png)
+<br><br>
+Seleccione la red y haga clic en la pestaña "Connect" que se encuentra debajo de "Site Information".
+<br><br>
 
 
 
