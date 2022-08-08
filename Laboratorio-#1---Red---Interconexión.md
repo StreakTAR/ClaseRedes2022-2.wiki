@@ -113,3 +113,19 @@ Haga clic en el icono "Command Prompt". Verifique que la PC haya recibido una di
 <br><br>
 ### Cuarta Parte (Configurar "Cloud0")
 Haga clic en el ícono "Cloud0" y luego haga clic en la pestaña "Physical". El dispositivo necesitará un módulo que aún no está instalado. El PT-CLOUD-NM-1CFE que es para una conexión de cable Ethernet. Apague el dispositivo haciendo clic en el botón de encendido y arrastre el módulo a un puerto de módulo vacío y luego vuelva a encender el dispositivo.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183530985-e933fa38-2b6f-476d-afc1-789755c4ca57.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183531023-db622acb-b51e-4d55-b76f-432df6e78ceb.png)
+<br><br>
+Luego, habrá que identificar los puertos de "Origen" y "Destino".
+<br><br>
+Haga clic en la pestaña "Config" en la ventana de "Cloud0". Luego, Haga clic en "Ethernet" ubicado debajo de "INTERFACE" en el panel izquierdo. En la ventana de configuración de "Ethernet", seleccione "Cable" como Red de proveedor, como se muestra en la imagen.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183531995-a1ede9c4-fc47-4e57-87fd-ba4ec320cefb.png)
+<br><br>
+En el panel izquierdo, haga clic en "Cable" el cual queda debajo de la pestaña "CONNECTIONS". En el primer cuadro desplegable, elija "Coaxial7" y en el segundo cuadro desplegable, elija "Ethernet6". A continuación, haga clic en el botón "Add" para agregarlos como puerto de origen y puerto de destino, como se muestra en la siguiente imagen. 
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183532054-56cc3e0f-b794-4fb1-ad1a-ce589c1d5299.png)
+ 
+
