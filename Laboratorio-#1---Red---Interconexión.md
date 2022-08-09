@@ -151,4 +151,33 @@ En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra e
 Haga clic en "Add" para guardar el "DHCP".
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183534513-62306653-0ad6-47ee-9408-9e9894896a58.png)
+<br><br>
+Configure "Server0" como un servidor DNS para proporcionar un nombre de dominio para la resolución de direcciones IPv4. En la pestaña "Services", seleccione DNS desde la lista "SERVICES" en el panel izquierdo.
+<br><br>
+Configure el servicio DNS usando los siguientes ajustes como se muestra en la imagen.
+<br><br>
+** Haga clic en "On" para activar el servicio DNS.
+<br>
+** Name: Cisco.com
+<br>
+** Type: A Record
+<br>
+** Address: 208.67.220.220
+<br><br>
+Haga clic en "Add" para guardar el "DNS".
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183536010-b4a752db-9342-48c1-918d-d084e174400c.png)
+<br><br>
+Configure los "Global Settings" del "Server0"
+<br><br>
+Seleccione la pestaña "Config". Luego, haga clic en "Settings" en el panel izquierdo. Configure los "Global Settings" del servidor de la siguiente manera:
+<br><br>
+** Seleccione el botón "Static" en la seccion "Gateway/DNS IPv4".
+<br>
+** Gateway: 208.67.220.1
+<br>
+** DNS Server: 208.67.220.220
+
+
+
 
