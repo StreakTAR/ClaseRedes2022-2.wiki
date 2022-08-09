@@ -233,4 +233,13 @@ Finalmente obtendrá dos nubes de la siguiente manera, de forma mas organizada y
 ![image](https://user-images.githubusercontent.com/110574054/183541000-955fedae-808d-4800-96f7-27a0af7e55a2.png)
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183541109-a95ba1fc-5c0c-4c94-9eda-ec927f332f0c.png)
-
+<br><br>
+# Desafios y Conclusiones
+<br><br>
+Como desafío se nos presento principalmente sobre como hacer que el servidor funcione correctamente y nos conecte a la pagina de cisco.com, revisamos diferentes tutoriales para ver como se podría conectar para que los equipos entren fácilmente a la pagina. Al final luego de investigar y ver diferentes tutoriales logramos conectar el servidor para que nos diera correctamente el redireccionamiento hacia la pagina.
+<br><br>
+Otro reto que no sabíamos realmente sobre como hacerlo, fue aprender a usar un poco GitHub para crear la wiki. No estábamos seguro sobre que formato se debía hacer o sobre que estructura hacerlo, al final decidimos que una guía con todas las explicaciones seria lo mas optimo para aquellos que podrían necesitar este laboratorio y también aquellos que por curiosidad se pasan por la wiki.
+<br><br>
+En conclusión, creemos que gracias a los cursos de Cisco Packet Tracer se nos facilito de gran manera realizar este laboratorio, ya que, sabíamos cuales eran los dispositivos necesario, los cables necesarios y así como la configuración para poder conectar los dispositivos de manera correcta.
+<br><br>
+# Video Explicativo
