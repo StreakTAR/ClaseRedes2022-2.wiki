@@ -214,12 +214,12 @@ Desde el "Command Prompt" emita el comando ping Cisco.com. El ping puede tardar 
 # Paso 4 (Cambiar Nombre Y Crear Clusters)[Opcional]
 En este paso aunque no es obligatorio, si desea ser mas organizado y diferenciar los dispositivos de una mejor manera, se lo recomendamos.
 <br><br>
-### Primera Parte (Cambiar nombre)
+## Primera Parte (Cambiar nombre)
 Para cambiar el nombre simplemente coloque el cursor sobre el nombre del dispositivo y posteriormente haga doble clic sobre el mismo. Luego, coloque el nombre que desee sobre el dispositivo.
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183540302-55c6f23f-f8fd-40ae-b597-4b21e469ba28.png)
 <br><br>
-### Segunda Parte (Crear Clusters)
+## Segunda Parte (Crear Clusters)
 Para crear un cluster, deje oprimido el cursor y pase por encima de los dispositivos en los cuales quiere agregar el cluster. Debe Aparecer un rectangulo de la siguiente forma:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183540524-ecadabaf-d481-497b-a8eb-aa72f4f48e16.png)
