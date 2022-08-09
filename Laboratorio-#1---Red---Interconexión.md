@@ -192,4 +192,22 @@ Haga clic en "FastEthernet0" en el panel izquierdo de la pestaña "Config". Conf
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183537341-3b4e3433-1bc1-4777-a928-48b9363b9fe6.png)
 <br><br>
-
+## Paso 3 (Verifique Conectividad)
+En este ultimo paso se comprobara la conexión a internet en "PC0". Primero se refrescaran los ajustes anteriores del IPv4 sobre "PC0".
+<br><br>
+Verifique que la "PC0" esté recibiendo la configuración de IPv4 proveniente de DHCP.
+<br><br>
+Haga clic en la "PC0", luego seleccione la pestaña "Desktop" de la ventana de configuración de la PC.
+<br><br>
+Haga clic en "Command Prompt".
+<br><br>
+En el "Command Prompt", actualice la configuración de IP emitiendo los comandos ipconfig /release y luego ipconfig /renew. El resultado debe mostrar que la "PC0" tiene una dirección IP en el rango 192.168.0.x, una máscara de subred, una puerta de enlace predeterminada y una dirección de servidor DNS como se muestra en la imagen.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183539392-f9d8d48e-fa8b-4f34-b986-8eacbbdc4114.png)
+<br><br>
+Ahora pruebe la conexión desde "Server0" hacia "PC0".
+<br><br>
+Desde el "Command Prompt" emita el comando ping Cisco.com. El ping puede tardar unos segundos en volver. Se deben recibir cuatro respuestas como se muestra en la imagen.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183539674-ce56d4f9-9eab-4fe9-a5bc-f76f5c897f2c.png)
+<br><br>
