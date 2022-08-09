@@ -211,3 +211,26 @@ Desde el "Command Prompt" emita el comando ping Cisco.com. El ping puede tardar 
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183539674-ce56d4f9-9eab-4fe9-a5bc-f76f5c897f2c.png)
 <br><br>
+## Paso 4 (Cambiar Nombre Y Crear Clusters)[Opcional]
+En este paso aunque no es obligatorio, si desea ser mas organizado y diferenciar los dispositivos de una mejor manera, se lo recomendamos.
+<br><br>
+### Primera Parte (Cambiar nombre)
+Para cambiar el nombre simplemente coloque el cursor sobre el nombre del dispositivo y posteriormente haga doble clic sobre el mismo. Luego, coloque el nombre que desee sobre el dispositivo.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183540302-55c6f23f-f8fd-40ae-b597-4b21e469ba28.png)
+<br><br>
+### Segunda Parte (Crear Clusters)
+Para crear un cluster, deje oprimido el cursor y pase por encima de los dispositivos en los cuales quiere agregar el cluster. Debe Aparecer un rectangulo de la siguiente forma:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183540524-ecadabaf-d481-497b-a8eb-aa72f4f48e16.png)
+<br><br>
+Luego, en la esquina superior derecha, encontrara una cuadrado el cual tiene dentro una nube. Haga clic en ese botón. Aparecerá una nube del siguiente modo:
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183540782-97a87c32-0512-4c83-a603-6a85255b0958.png)
+<br><br>
+Finalmente obtendrá dos nubes de la siguiente manera, de forma mas organizada y al hacer doble clic sobre ellas encontrara sus dispositivos.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183541000-955fedae-808d-4800-96f7-27a0af7e55a2.png)
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183541109-a95ba1fc-5c0c-4c94-9eda-ec927f332f0c.png)
+
