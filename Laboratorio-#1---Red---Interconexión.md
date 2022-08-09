@@ -243,3 +243,9 @@ Otro reto que no sabíamos realmente sobre como hacerlo, fue aprender a usar un 
 En conclusión, creemos que gracias a los cursos de Cisco Packet Tracer se nos facilito de gran manera realizar este laboratorio, ya que, sabíamos cuales eran los dispositivos necesario, los cables necesarios y así como la configuración para poder conectar los dispositivos de manera correcta.
 <br><br>
 # Video Explicativo
+Aqui va el video
+<br><br>
+# Referencias
+* "Cisco Skills for All". https://skillsforall.com/dashboard (accedido el 9 de agosto de 2022).
+* Altatec Seguridad. Como Configurar Servidor Web en Packet Tracer 2020. (5 de octubre de 2019). Accedido el 9 de agosto de 2022. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xkLK7MWUIgQ
+* eclassvirtual. Configuración de un servidor en Cisco Packet Tracer. (8 de junio de 2016). Accedido el 9 de agosto de 2022. [Video en línea]. Disponible: https://www.youtube.com/watch?v=Uoalw36ohbA
