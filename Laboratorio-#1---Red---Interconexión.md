@@ -177,7 +177,19 @@ Seleccione la pestaña "Config". Luego, haga clic en "Settings" en el panel izqu
 ** Gateway: 208.67.220.1
 <br>
 ** DNS Server: 208.67.220.220
-
-
-
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183536731-8dba2a3e-a920-4529-b1d9-b03eb8007d9a.png)
+<br><br>
+Configure los ajustes de "FastEthernet0 Interface" del "Server0".
+<br><br>
+Haga clic en "FastEthernet0" en el panel izquierdo de la pestaña "Config". Configure los ajustes de la interfaz "FastEthernet0" del "Server0" de la siguiente manera:
+<br><br>
+** Seleccione "Estatic" en la seccion "IP Configuration"
+<br>
+** IP Adress: 208.67.220.220
+<br>
+** Subnet Mask: 255.255.255.0
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183537341-3b4e3433-1bc1-4777-a928-48b9363b9fe6.png)
+<br><br>
 
