@@ -134,13 +134,19 @@ Haga clic en el icono "Server0" y seleccione la pestaña "Services". Seleccione 
 <br><br>
 En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra en la imagen con los siguientes ajustes.
 <br><br>
-1. Haga clic en "On" para activar el servicio DCHP.
-2. Pool Name: DHCPpool
-3. Default Gateway: 208.67.220.220
-4. DNS Server: 208.67.220.220
-5. Starting IP Adress: 208.67.220.1
-6. Subnet Mask: 255.255.255.0
-7. Maximum Number of Users: 50
+Haga clic en "On" para activar el servicio DCHP.
+<br><br>
+Pool Name: DHCPpool
+<br><br>
+Default Gateway: 208.67.220.220
+<br><br>
+DNS Server: 208.67.220.220
+<br><br>
+Starting IP Adress: 208.67.220.1
+<br><br>
+Subnet Mask: 255.255.255.0
+<br><br>
+Maximum Number of Users: 50
 <br><br>
 Haga clic en "Add" para guardar el "DHCP".
 <br><br>
