@@ -141,4 +141,7 @@ En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra e
 * Starting IP Adress: 208.67.220.1
 * Subnet Mask: 255.255.255.0
 * Maximum Number of Users: 50
-<br><br>Haga clic en "Add" para guardar el "DHCP".
+<br><br>
+Haga clic en "Add" para guardar el "DHCP".
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/183534513-62306653-0ad6-47ee-9408-9e9894896a58.png)
