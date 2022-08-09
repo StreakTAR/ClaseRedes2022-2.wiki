@@ -134,7 +134,7 @@ Haga clic en el icono "Server0" y seleccione la pestaña "Services". Seleccione 
 <br><br>
 En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra en la imagen con los siguientes ajustes.
 <br><br>
-Haga clic en "On" para activar el servicio DCHP.
+** Haga clic en "On" para activar el servicio DCHP.
 <br><br>
 Pool Name: DHCPpool
 <br><br>
