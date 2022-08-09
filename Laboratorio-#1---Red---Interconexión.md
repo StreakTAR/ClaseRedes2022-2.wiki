@@ -140,7 +140,7 @@ En la ventana de configuración de "DHCP", configure un "DHCP" como se muestra e
 * DNS Server: 208.67.220.220
 * Starting IP Adress: 208.67.220.1
 * Subnet Mask: 255.255.255.0
-* Maximum Number of Users: 50
+* Maximum Number of Users: 50 *
 <br><br>
 Haga clic en "Add" para guardar el "DHCP".
 <br><br>
