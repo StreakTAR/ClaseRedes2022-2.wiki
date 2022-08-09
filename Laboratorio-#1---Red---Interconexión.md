@@ -243,7 +243,7 @@ Otro reto que no sabíamos realmente sobre como hacerlo, fue aprender a usar un 
 En conclusión, creemos que gracias a los cursos de Cisco Packet Tracer se nos facilito de gran manera realizar este laboratorio, ya que, sabíamos cuales eran los dispositivos necesario, los cables necesarios y así como la configuración para poder conectar los dispositivos de manera correcta.
 <br><br>
 # Video Explicativo
-https://www.youtube.com/watch?v=7mZLEOnXTHQ
+https://youtu.be/6kSi3VvmyJM
 <br><br>
 # Referencias
 * "Cisco Skills for All". https://skillsforall.com/dashboard (accedido el 9 de agosto de 2022).
