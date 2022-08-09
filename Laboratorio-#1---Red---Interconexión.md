@@ -1,9 +1,9 @@
 ¿Cómo permitir que Juanita Pérez y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos?
 
-## Paso 1 (Construir la tipología)
+# Paso 1 (Construir la tipología)
 En este laboratorio se usara la aplicación descargable de Cisco Packet Tracer (CPT). De esta manera se hará uso de los dispositivos como: PC, Laptop, Home Router, Cable Modem, PT-Cloud y Server todo esto conectado correctamente para hacer la simulación de manera correcta.
 <br><br>
-### Primera Parte (Escoger los dispositivos)
+## Primera Parte (Escoger los dispositivos)
 Al abrir CPT vaya a la esquina inferior izquierda en donde encontrara los diferentes dispositivos para colocar en su espacio de trabajo como puede ver a continuación:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183511495-44e0af8c-bb12-4bc2-8e2e-0a0b2a392798.png)
@@ -24,7 +24,7 @@ Su espacio de trabajo tuvo que quedar algo parecido a lo siguiente:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183515379-5dbc503b-3dc2-4d47-ac94-4e10ec1438a7.png)
 <br><br>
-### Segunda Parte (Conexión De Cables Entre Dispositivos)
+## Segunda Parte (Conexión De Cables Entre Dispositivos)
 Para finalizar este paso continuaremos a conectar los dispositivos. Para escoger el cable correspondiente iremos a la misma parte inferior izquierda y escogeremos la opción [Connections]:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183518338-5b5eca23-4877-40cb-a070-cc41d149d99f.png)
@@ -41,10 +41,10 @@ Finalmente su espacio de trabajo se vera de la siguiente manera:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183520929-2552b884-fd61-43be-805d-8f9579282b04.png)
 <br><br>
-## Paso 2 (Configurar los [Network Devices])
+# Paso 2 (Configurar los [Network Devices])
 En este paso procederemos a configurar los dispositivos para que estos puedan acceder correctamente a internet y tengan su respectiva IP.
 <br><br>
-### Primera Parte (Configurar "Wireless router0")
+## Primera Parte (Configurar "Wireless router0")
 Empezaremos creando la red inalámbrica. De este modo aquellos dispositivos que tengan una tarjeta de red inalámbrica se podrán conectar a internet.
 <br><br>
 Haga clic en el icono del "Wireless Router0" en su espacio de trabajo para abrir la ventana de configuración del dispositivo.
@@ -69,7 +69,7 @@ En la "DHCP Server Settings", verifique que el botón "Enabled" esté selecciona
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183525111-341c7541-8f05-4dbb-aba5-27bf06df2741.png)
 <br><br>
-### Segunda Parte (Configurar la "Laptop0")
+## Segunda Parte (Configurar la "Laptop0")
 En esta parte configuraremos la "Laptop0" para que pueda acceder inalámbricamente al "Wireless Router0".
 <br><br>
 Haga clic en el icono de la "Laptop0", en las ventanas de configuración de la "Laptop0", seleccione la pestaña "Physical".
@@ -98,7 +98,7 @@ Su espacio de trabajo ahora se ve de la siguiente manera:
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183527689-7005b412-13fd-4b07-9543-57afe3716102.png)
 <br><br>
-### Tercera Parte (Configurar "PC0")
+## Tercera Parte (Configurar "PC0")
 Seguiremos con la configuración alámbrica del "PC0" para que este pueda recibir su DHCP y posteriormente tener su dirección IP.
 <br><br>
 Haga clic en el ícono de "PC0" y seleccione la pestaña "Desktop" y luego el ícono de "IP Configuration".
@@ -111,7 +111,7 @@ Haga clic en el icono "Command Prompt". Verifique que la PC haya recibido una di
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183528963-80d97e01-5c0c-4105-8fbd-81b265e491ce.png)
 <br><br>
-### Cuarta Parte (Configurar "Cloud0")
+## Cuarta Parte (Configurar "Cloud0")
 Haga clic en el ícono "Cloud0" y luego haga clic en la pestaña "Physical". El dispositivo necesitará un módulo que aún no está instalado. El PT-CLOUD-NM-1CFE que es para una conexión de cable Ethernet. Apague el dispositivo haciendo clic en el botón de encendido y arrastre el módulo a un puerto de módulo vacío y luego vuelva a encender el dispositivo.
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183530985-e933fa38-2b6f-476d-afc1-789755c4ca57.png)
@@ -127,7 +127,7 @@ Haga clic en la pestaña "Config" en la ventana de "Cloud0". Luego, Haga clic en
 En el panel izquierdo, haga clic en "Cable" el cual queda debajo de la pestaña "CONNECTIONS". En el primer cuadro desplegable, elija "Coaxial7" y en el segundo cuadro desplegable, elija "Ethernet6". A continuación, haga clic en el botón "Add" para agregarlos como puerto de origen y puerto de destino, como se muestra en la siguiente imagen. 
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183532054-56cc3e0f-b794-4fb1-ad1a-ce589c1d5299.png)
-### Quinta Parte (Configuración "Server0")
+## Quinta Parte (Configuración "Server0")
 Configuraremos "Server0" como un servidor DHCP.
 <br><br>
 Haga clic en el icono "Server0" y seleccione la pestaña "Services". Seleccione "DHCP" de la lista de "SERVICES" en el panel izquierdo.
@@ -192,7 +192,7 @@ Haga clic en "FastEthernet0" en el panel izquierdo de la pestaña "Config". Conf
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183537341-3b4e3433-1bc1-4777-a928-48b9363b9fe6.png)
 <br><br>
-## Paso 3 (Verifique Conectividad)
+# Paso 3 (Verifique Conectividad)
 En este ultimo paso se comprobara la conexión a internet en "PC0". Primero se refrescaran los ajustes anteriores del IPv4 sobre "PC0".
 <br><br>
 Verifique que la "PC0" esté recibiendo la configuración de IPv4 proveniente de DHCP.
@@ -211,7 +211,7 @@ Desde el "Command Prompt" emita el comando ping Cisco.com. El ping puede tardar 
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/183539674-ce56d4f9-9eab-4fe9-a5bc-f76f5c897f2c.png)
 <br><br>
-## Paso 4 (Cambiar Nombre Y Crear Clusters)[Opcional]
+# Paso 4 (Cambiar Nombre Y Crear Clusters)[Opcional]
 En este paso aunque no es obligatorio, si desea ser mas organizado y diferenciar los dispositivos de una mejor manera, se lo recomendamos.
 <br><br>
 ### Primera Parte (Cambiar nombre)
