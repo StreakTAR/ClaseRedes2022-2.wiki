@@ -28,8 +28,8 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 ## Configuración de los switches.
 ![image](https://user-images.githubusercontent.com/98617073/192426037-c67b2186-bcf3-489e-ad15-4d1bace06c1c.png)
 
-## Configuración de el modem.
-![image](https://user-images.githubusercontent.com/98617073/192426061-58cfaae4-e706-4d07-95d6-dc9fe7beb8bb.png)
+## Configuración de el router.
+Para configurar nuestro router primero es necesario conectar una laptop a la interfaz de consola del equipo, abrimos la pestaña de la laptop dándole click a esta, nos dirigimos a la pestaña “Desktop” y abrimos la pestaña de “Terminal”, en esta utilizamos el comando enable para entrar al modo EXEC privilegiado el cual nos permitirá utilizar comandos de control, configuración y administración del dispositivo, a partir de aquí utilizamos el comando configure terminal, ya dentro de la configuración utilizamos el comando hostname seguido de el nombre de nuestra elección, luego utilizando el comando interface seguido de la interfaz que se desea configurar, luego escribimos el comando ip address seguido de la IP del router y su mascara de subred, para finalizar utilizamos el comando no shutdown para habilitar la interfaz que recién configurados.
 
 
 # Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
