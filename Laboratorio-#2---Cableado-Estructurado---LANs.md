@@ -1,1 +1,1 @@
-hola
+Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala de Redes (workshop#4). Construya una LAN en la sala de redes emulado en Cisco Packet Tracer, al igual simule y analice el trafico generado dentro de la LAN al diagnosticar la conectividad entre PC's y estos con su puerta de enlace (Gateway).
