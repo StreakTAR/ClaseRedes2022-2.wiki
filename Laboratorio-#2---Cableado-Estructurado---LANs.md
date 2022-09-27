@@ -74,7 +74,7 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 
 # Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
 
-## No hubo ningún error en el punto 6
+## No hubo ningún error en el punto anterior.
 
 
 # Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
