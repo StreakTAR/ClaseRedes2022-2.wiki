@@ -79,7 +79,13 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 Para poder configurar de manera correcta el Spanning-Tree Protocol. Se necesita tener ya establecidos los diferentes Vlan del ejercicio de esta maner procedemos a usar el siguiente comando "spanning-tree Vlan (Numero de Vlan) root primary" de esta manera se establece el switch que sera el puente raiz.
 <br><br>
 De esta manera al tener 3 Switch diferentes se podría establecer de igual manera un numero identificativo para cada switch el cual daria la prioridaad y así obtener un puente raiz.
+![image](https://user-images.githubusercontent.com/110574054/192587986-a69038e8-8303-4312-9400-dca3190dddfc.png)
+
 ## Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+En este caso se debe entrar al CLI del switch para poder configurar el telnet y que puedan enviar los datos sin ningún problema y con una contraseña.
+<br><br>
+![image](https://user-images.githubusercontent.com/110574054/192589396-b1b16540-e014-47fd-8aee-c3d6232bf711.png)
+
 
 
 # Video
