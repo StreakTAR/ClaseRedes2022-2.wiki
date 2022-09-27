@@ -63,3 +63,22 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 
 ## Añadir la Vlan de Enlaces troncales 802.1q (VLAN 99 nativa)
 <img width="783" alt="Captura de Pantalla 2022-09-26 a la(s) 11 00 40 p m" src="https://user-images.githubusercontent.com/98617073/192428941-dca6aaf1-fa60-40d9-9a75-fa930ff94e6c.png">
+
+# Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+
+## Enviar paquetes con la función que nos ofrece Cisco Packet Tracer.
+![image](https://user-images.githubusercontent.com/98617073/192426835-2b8c7ddd-dcbc-4e5f-b9c1-4293c99b659c.png)
+
+## Realizar la prueba del pc 0 al pc3.
+![image](https://user-images.githubusercontent.com/98617073/192427013-4c30e77d-bed9-44b0-ba05-ef6f23d9c485.png)
+
+## Comprobar los resultados donde se puede ver que el tramo llega exitosamente.
+![image](https://user-images.githubusercontent.com/98617073/192427151-46d43bd5-9c19-4626-ae94-7868a69a0711.png)
+
+## Realizar una segunda comprobación con otro pc que tenga una vlan diferente que en este caso es el pc4.
+![image](https://user-images.githubusercontent.com/98617073/192427348-3a3e7827-08ab-49bf-8028-437aa9e92829.png)
+
+## Verificar que el envío se pierde porque el pc0 no puede transmitir a una vlan distinta de la suya.
+![image](https://user-images.githubusercontent.com/98617073/192427533-0b889f4f-a6a9-4502-b656-ed512ea06f99.png)
+
+# Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.
