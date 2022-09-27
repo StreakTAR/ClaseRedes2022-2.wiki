@@ -9,3 +9,8 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 6. Sustentar los resultados obtenidos en la práctica por medio de un video.
 # Procedimiento, Resultado y Análisis.
 ## Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
+
+3. MATERIALES
+● 1 PC.
+● Cableado estructurado Sala de redes
+● Cisco Packet Tracer.
