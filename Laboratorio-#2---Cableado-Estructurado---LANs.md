@@ -17,14 +17,12 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 ● Cableado estructurado Sala de redes
 
 ● Cisco Packet Tracer.
-<img width="545" alt="Captura de Pantalla 2022-09-26 a la(s) 10 24 05 p m" src="https://user-images.githubusercontent.com/98617073/192424760-de08a225-b0b1-4891-bbdf-efa7a3647f6c.png">
-
 
 # Montaje de la topología lógica en la sala de redes emulada CISCO Packet Tracer.
+<img width="545" alt="Captura de Pantalla 2022-09-26 a la(s) 10 24 05 p m" src="https://user-images.githubusercontent.com/98617073/192424760-de08a225-b0b1-4891-bbdf-efa7a3647f6c.png">
 
 # Paso 2
 Hacer la configuración de la ip y la subnet mask de cada pc reemplazando la x por el 6.
-<img width="545" alt="Captura de Pantalla 2022-09-26 a la(s) 10 24 05 p m" src="https://user-images.githubusercontent.com/98617073/192424814-6460603e-040d-405f-8b66-b29515f453d0.png">
 
 
 # Paso 3
