@@ -43,5 +43,8 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 ## Comprobar los resultados donde se puede ver que el tramo llega exitosamente.
 ![image](https://user-images.githubusercontent.com/98617073/192427151-46d43bd5-9c19-4626-ae94-7868a69a0711.png)
 
-## realizar una segunda comprobación con otro pc que tenga una vlan diferente que en este caso es el pc4.
+## Realizar una segunda comprobación con otro pc que tenga una vlan diferente que en este caso es el pc4.
 ![image](https://user-images.githubusercontent.com/98617073/192427348-3a3e7827-08ab-49bf-8028-437aa9e92829.png)
+
+## Verificar que el envío se pierde porque el pc0 no puede transmitir a una vlan distinta de la suya.
+![image](https://user-images.githubusercontent.com/98617073/192427533-0b889f4f-a6a9-4502-b656-ed512ea06f99.png)
