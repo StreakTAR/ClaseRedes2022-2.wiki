@@ -71,3 +71,10 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 
 ## Verificar que el envío se pierde porque el pc0 no puede transmitir a una vlan distinta de la suya.
 ![image](https://user-images.githubusercontent.com/98617073/192427533-0b889f4f-a6a9-4502-b656-ed512ea06f99.png)
+
+# Si en el punto 6 encuentra problema(s) de conectividad, proponga y configure una solución al problema(s) identificado(s). Realice nuevamente las pruebas de conectividad para verificar su configuración. Capture la verificación realizada.
+
+## No hubo ningún error en el punto 6
+
+
+# Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
