@@ -85,8 +85,13 @@ De esta manera al tener 3 Switch diferentes se podría establecer de igual maner
 En este caso se debe entrar al CLI del switch para poder configurar el telnet y que puedan enviar los datos sin ningún problema y con una contraseña.
 <br><br>
 ![image](https://user-images.githubusercontent.com/110574054/192589396-b1b16540-e014-47fd-8aee-c3d6232bf711.png)
-
-
+<br><br>
+De esta manera se procede a usar el comando en el command prompt de la siguiente manera:
+<br><br>
+"telnet (numero de la ip a donde se quiere hacer el telnet)"
+<br><br>
+Como por ejemplo:
+![image](https://user-images.githubusercontent.com/110574054/192590339-c6083a67-82b8-426b-a44e-dbac978940b3.png)
 
 # Video
 https://youtu.be/2o_r5xuiDyA
