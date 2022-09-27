@@ -76,6 +76,11 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 
 
 ## Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+Para poder configurar de manera correcta el Spanning-Tree Protocol. Se necesita tener ya establecidos los diferentes Vlan del ejercicio de esta maner procedemos a usar el siguiente comando "spanning-tree Vlan (Numero de Vlan) root primary" de esta manera se establece el switch que sera el puente raiz.
+<br><br>
+De esta manera al tener 3 Switch diferentes se podría establecer de igual manera un numero identificativo para cada switch el cual daria la prioridaad y así obtener un puente raiz.
+## Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
 
 # Video
 https://youtu.be/2o_r5xuiDyA
