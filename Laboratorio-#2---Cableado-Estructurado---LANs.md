@@ -12,5 +12,7 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 
 3. MATERIALES
 ● 1 PC.
+
 ● Cableado estructurado Sala de redes
+
 ● Cisco Packet Tracer.
