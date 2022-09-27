@@ -17,3 +17,6 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 ● Cableado estructurado Sala de redes
 
 ● Cisco Packet Tracer.
+
+
+# proceso
