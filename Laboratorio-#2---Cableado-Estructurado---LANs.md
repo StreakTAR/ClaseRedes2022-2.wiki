@@ -8,7 +8,7 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 5. Simular y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
 6. Sustentar los resultados obtenidos en la práctica por medio de un video.
 # Procedimiento, Resultado y Análisis.
-## Montamos la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
+## Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
 
 # Materiales
 
@@ -21,8 +21,9 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 # Montaje de la topología lógica en la sala de redes emulada CISCO Packet Tracer.
 <img width="545" alt="Captura de Pantalla 2022-09-26 a la(s) 10 24 05 p m" src="https://user-images.githubusercontent.com/98617073/192424760-de08a225-b0b1-4891-bbdf-efa7a3647f6c.png">
 
-# Paso 2
-Hacer la configuración de la ip y la subnet mask de cada pc reemplazando la x por el 6.
+# Realice la configuración básica de los switches y router CISCO 
+Asigne manualmente a cada una de las interfaces de red las direcciones IP mostradas en la Tabla
+![image](https://user-images.githubusercontent.com/98617073/192425164-6806f7a4-092f-46c0-95db-4bb0b4a019e6.png)
 
 
 # Paso 3
