@@ -19,4 +19,12 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 ● Cisco Packet Tracer.
 
 
-# proceso
+# Paso 1
+Se basa en la documentación del laboratorio en donde el pc1 tiene una ip 10.x.30.7 donde la x se reemplaza con el numero de grupo (6) por lo que queda 10.9.30.7 con una subnet mask 255.255.255.0 y el default gateway resultaria 10.9.30.1.
+Esta configuración se realizó con el fin de tener un funcionamiento óptimo del router y del switch.
+
+# Paso 2
+Hacer la configuración de la ip y la subnet mask de cada pc reemplazando la x por el 6.
+
+# Paso 3
+Verificar de que se hicieron las vlan y que un envío de paquete de datos no pase a un pc que no pertenece a su vlan.
