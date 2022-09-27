@@ -51,3 +51,11 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 
 # Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
 ![image](https://user-images.githubusercontent.com/98617073/192427808-80ef64bd-32d6-418e-9a62-2a1a78e635c4.png)
+
+## Añadir la Vlan de Tesorería
+
+## Añadir la Vlan de Marketing
+
+## Añadir la Vlan de Tecnología
+
+## Añadir la Vlan de Enlaces troncales 802.1q (VLAN 99 nativa)
