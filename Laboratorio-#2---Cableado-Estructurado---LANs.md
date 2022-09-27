@@ -7,4 +7,5 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 4. Configurar VLAN y el protocolo Spanning Tree (STP, 802.1D) en switches CISCO.
 5. Simular y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
 6. Sustentar los resultados obtenidos en la práctica por medio de un video.
-# Procedimiento, Resultado y Analisis.
+# Procedimiento, Resultado y Análisis.
+## Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
