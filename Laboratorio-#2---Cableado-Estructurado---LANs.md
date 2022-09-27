@@ -91,6 +91,7 @@ De esta manera se procede a usar el comando en el command prompt de la siguiente
 "telnet (numero de la ip a donde se quiere hacer el telnet)"
 <br><br>
 Como por ejemplo:
+<br><br>
 ![image](https://user-images.githubusercontent.com/110574054/192590339-c6083a67-82b8-426b-a44e-dbac978940b3.png)
 
 # Video
