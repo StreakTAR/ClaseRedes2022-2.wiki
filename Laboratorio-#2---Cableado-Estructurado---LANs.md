@@ -78,3 +78,6 @@ Para configurar nuestro router primero es necesario conectar un portátil al pue
 
 
 # Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+
+#Video
+https://youtu.be/2o_r5xuiDyA
