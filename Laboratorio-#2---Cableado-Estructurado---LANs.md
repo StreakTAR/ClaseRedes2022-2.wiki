@@ -48,3 +48,6 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 
 ## Verificar que el envío se pierde porque el pc0 no puede transmitir a una vlan distinta de la suya.
 ![image](https://user-images.githubusercontent.com/98617073/192427533-0b889f4f-a6a9-4502-b656-ed512ea06f99.png)
+
+# Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 2.
+![image](https://user-images.githubusercontent.com/98617073/192427808-80ef64bd-32d6-418e-9a62-2a1a78e635c4.png)
