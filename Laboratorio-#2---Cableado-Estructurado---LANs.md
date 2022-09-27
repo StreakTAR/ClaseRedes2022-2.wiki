@@ -26,9 +26,10 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 ![image](https://user-images.githubusercontent.com/98617073/192425164-6806f7a4-092f-46c0-95db-4bb0b4a019e6.png)
 
 ## Configuración de los switches.
-dfgsdgadsf
+![image](https://user-images.githubusercontent.com/98617073/192426037-c67b2186-bcf3-489e-ad15-4d1bace06c1c.png)
 
-## Configuración de los switches.
-dsafdasfads
+## Configuración de el modem.
+![image](https://user-images.githubusercontent.com/98617073/192426061-58cfaae4-e706-4d07-95d6-dc9fe7beb8bb.png)
+
 
 # Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
