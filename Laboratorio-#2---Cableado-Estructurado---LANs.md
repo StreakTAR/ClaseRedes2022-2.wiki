@@ -25,6 +25,10 @@ Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala 
 Asigne manualmente a cada una de las interfaces de red las direcciones IP mostradas en la Tabla
 ![image](https://user-images.githubusercontent.com/98617073/192425164-6806f7a4-092f-46c0-95db-4bb0b4a019e6.png)
 
+## Configuración de los switches.
+dfgsdgadsf
 
-# Paso 3
-Verificar de que se hicieron las vlan y que un envío de paquete de datos no pase a un pc que no pertenece a su vlan.
+## Configuración de los switches.
+dsafdasfads
+
+# Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
