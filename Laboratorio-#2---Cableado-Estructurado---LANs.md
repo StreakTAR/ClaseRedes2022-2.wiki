@@ -33,3 +33,6 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 
 
 # Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+## Enviar paquetes con la función que nos ofrece Cisco Packet Tracer.
+![image](https://user-images.githubusercontent.com/98617073/192426835-2b8c7ddd-dcbc-4e5f-b9c1-4293c99b659c.png)
