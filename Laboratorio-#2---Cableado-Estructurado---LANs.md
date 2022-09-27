@@ -53,9 +53,13 @@ Asigne manualmente a cada una de las interfaces de red las direcciones IP mostra
 ![image](https://user-images.githubusercontent.com/98617073/192427808-80ef64bd-32d6-418e-9a62-2a1a78e635c4.png)
 
 ## Añadir la Vlan de Tesorería
+<img width="984" alt="Captura de Pantalla 2022-09-26 a la(s) 10 57 25 p m" src="https://user-images.githubusercontent.com/98617073/192428708-f88054f5-1996-4c2f-8f5f-c8ac7d843a2d.png">
 
 ## Añadir la Vlan de Marketing
+<img width="845" alt="Captura de Pantalla 2022-09-26 a la(s) 10 59 17 p m" src="https://user-images.githubusercontent.com/98617073/192428793-d4ff3fd6-a023-44ee-bfe4-ed573ca5330e.png">
 
 ## Añadir la Vlan de Tecnología
+<img width="884" alt="Captura de Pantalla 2022-09-26 a la(s) 10 59 54 p m" src="https://user-images.githubusercontent.com/98617073/192428856-55be5825-4917-462b-a82d-e5243287fd0f.png">
 
 ## Añadir la Vlan de Enlaces troncales 802.1q (VLAN 99 nativa)
+<img width="783" alt="Captura de Pantalla 2022-09-26 a la(s) 11 00 40 p m" src="https://user-images.githubusercontent.com/98617073/192428941-dca6aaf1-fa60-40d9-9a75-fa930ff94e6c.png">
