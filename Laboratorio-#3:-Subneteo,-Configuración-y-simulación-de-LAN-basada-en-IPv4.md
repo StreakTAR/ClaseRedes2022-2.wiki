@@ -1,25 +1,15 @@
 # Objetivos
-§ Afianzar los conceptos relacionados con redes LAN, VLAN, IPv4 y Subneteo.
-
-§ Plantear una propuesta de solución para la división de redes por medio del protocolo IP versión 4 y Subneteo.
-
-§ Construir una LAN en la sala de redes emulado en CISCO Packet Tracer.
-
-§ Realizar tareas de configuración básica de dispositivos de red switch LAN y router CISCO.
-
-§ Configurar VLAN y el protocolo Spanning Tree (STP, 802.1D) en switches CISCO.
-
-§ Simular y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
-
-§ Sustentar los resultados obtenidos en la práctica por medio de un video.
-
-§ Presentar un informe de laboratorio en Bitbucket.
-
+- Afianzar los conceptos relacionados con redes LAN, VLAN, IPv4 y Subneteo.
+- Plantear una propuesta de solución para la división de redes por medio del protocolo IP versión 4 y Subneteo.
+- Construir una LAN en la sala de redes emulado en CISCO Packet Tracer.
+- Realizar tareas de configuración básica de dispositivos de red switch LAN y router CISCO.
+- Configurar VLAN y el protocolo Spanning Tree (STP, 802.1D) en switches CISCO.
+- Simular y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway).
+- Sustentar los resultados obtenidos en la práctica por medio de un video.
+- Presentar un informe de laboratorio en Bitbucket.
 
 Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala de Redes (workshop#4) y realice las siguientes tareas para la topología lógica de red de la Figura 1:
 <img width="688" alt="Captura de Pantalla 2022-10-11 a la(s) 10 53 54 a m" src="https://user-images.githubusercontent.com/98617073/195140548-33676040-0a5f-41c3-b4a2-94b1c412e5ab.png">
-
-
 
 # 1. Montaje en Cisco.
 Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
