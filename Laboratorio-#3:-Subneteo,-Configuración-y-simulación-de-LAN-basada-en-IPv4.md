@@ -14,3 +14,12 @@ El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . E
 
 ##
 ##
+
+# 3. Tabla de la topología.
+Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura:
+<img width="575" alt="Captura de Pantalla 2022-10-11 a la(s) 11 07 08 a m" src="https://user-images.githubusercontent.com/98617073/195143514-51ecfdef-17e6-40ed-8aa4-6cd2bb37e9b7.png">
+
+##
+##
+
+# 4. 
