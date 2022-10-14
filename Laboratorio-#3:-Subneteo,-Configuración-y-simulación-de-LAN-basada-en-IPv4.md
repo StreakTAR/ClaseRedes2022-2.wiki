@@ -23,10 +23,11 @@ Los materiales que se implementaron para este laboratorio fueron:
 Como podemos ver tenemos la topología fisica ya montada en cisco packet tracer, como se nos fue indicado en la guía, donde se usaron 9 Pc's, 3 Switch CISCO Serie 2960 y un Router cisco 2811.
 
 
-# 2. División de redes para 254 clientes.
+# 2. Cableado estructurado y división de redes para 254 cliente.
 ![LAB3-I2.png](https://i.postimg.cc/TYm2Dg1v/LAB3-I2.png)
 Aquí tenemos elaborado el cableado estructurado en cisco packet tracer tal cual, como se realizo en el workshop número 4.
 
+## División de redes.
 El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . El administrador nos pide plantear una propuesta de división de redes para las subredes presentadas en la topología de red, teniendo en cuenta la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes, dado esto se realiza el siguiente subneteo:
 
 ![LAB3-I4.png](https://i.postimg.cc/8zdw0KKk/LAB3-I4.png)
