@@ -18,12 +18,11 @@ Como podemos ver tenemos la topología ya montada en cisco packet tracert, como 
 
 # 2. División de redes para 254 clientes.
 ![LAB3-I2.png](https://i.postimg.cc/TYm2Dg1v/LAB3-I2.png)
-Aquí tenemos elaborado el cableado estructurado en cisco packet tracert tal cual, como se relaizo en el laboratorio numéro 2.
+Aquí tenemos elaborado el cableado estructurado en cisco packet tracert tal cual, como se realizo en el laboratorio número 2.
 
 El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . El administrador nos pide plantear una propuesta de división de redes para las subredes presentadas en la topología de red, teniendo en cuenta la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes, dado esto se realiza el siguiente subneteo:
 
-##
-##
+![LAB3-I4.png](https://i.postimg.cc/8zdw0KKk/LAB3-I4.png)
 
 # 3. Tabla de la topología.
 Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura:   
