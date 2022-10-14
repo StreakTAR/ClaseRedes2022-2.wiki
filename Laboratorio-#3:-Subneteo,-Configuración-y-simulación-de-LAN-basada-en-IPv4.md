@@ -11,20 +11,21 @@
 Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala de Redes (workshop#4) y realice las siguientes tareas para la topología lógica de red de la Figura 1:
 <img width="688" alt="Captura de Pantalla 2022-10-11 a la(s) 10 53 54 a m" src="https://user-images.githubusercontent.com/98617073/195140548-33676040-0a5f-41c3-b4a2-94b1c412e5ab.png">
 
-## Materiales:
+# Materiales:
 Los materiales que se implementaron para este laboratorio fueron:
 * 1 Pc.
-* 
+* Cableado estructurado sala de redes. (workshop #4)
+* Cisco Packet Tracer
 
 # 1. Montaje en Cisco.
 ![LAB3-I1.png](https://i.postimg.cc/XJ6Qj0RM/LAB3-I1.png)
 
-Como podemos ver tenemos la topología fisica ya montada en cisco packet tracert, como se nos fue indicado en la guía, donde se usaron 9 Pc's, 3 Switch CISCO Serie 2960 y un Router cisco 2811.
+Como podemos ver tenemos la topología fisica ya montada en cisco packet tracer, como se nos fue indicado en la guía, donde se usaron 9 Pc's, 3 Switch CISCO Serie 2960 y un Router cisco 2811.
 
 
 # 2. División de redes para 254 clientes.
 ![LAB3-I2.png](https://i.postimg.cc/TYm2Dg1v/LAB3-I2.png)
-Aquí tenemos elaborado el cableado estructurado en cisco packet tracert tal cual, como se realizo en el laboratorio número 2.
+Aquí tenemos elaborado el cableado estructurado en cisco packet tracer tal cual, como se realizo en el workshop número 4.
 
 El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . El administrador nos pide plantear una propuesta de división de redes para las subredes presentadas en la topología de red, teniendo en cuenta la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes, dado esto se realiza el siguiente subneteo:
 
