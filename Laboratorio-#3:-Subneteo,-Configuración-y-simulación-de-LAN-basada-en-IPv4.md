@@ -11,10 +11,16 @@
 Para el desarrollo de esta práctica emplee el cableado estructurado de la Sala de Redes (workshop#4) y realice las siguientes tareas para la topología lógica de red de la Figura 1:
 <img width="688" alt="Captura de Pantalla 2022-10-11 a la(s) 10 53 54 a m" src="https://user-images.githubusercontent.com/98617073/195140548-33676040-0a5f-41c3-b4a2-94b1c412e5ab.png">
 
+## Materiales:
+Los materiales que se implementaron para este laboratorio fueron:
+* 1 Pc.
+* 
+
 # 1. Montaje en Cisco.
 ![LAB3-I1.png](https://i.postimg.cc/XJ6Qj0RM/LAB3-I1.png)
 
-Como podemos ver tenemos la topología ya montada en cisco packet tracert, como se nos fue indicado en la guía.
+Como podemos ver tenemos la topología fisica ya montada en cisco packet tracert, como se nos fue indicado en la guía, donde se usaron 9 Pc's, 3 Switch CISCO Serie 2960 y un Router cisco 2811.
+
 
 # 2. División de redes para 254 clientes.
 ![LAB3-I2.png](https://i.postimg.cc/TYm2Dg1v/LAB3-I2.png)
