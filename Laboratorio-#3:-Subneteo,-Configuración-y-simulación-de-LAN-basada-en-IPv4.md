@@ -100,3 +100,10 @@ Aquí al probar con otras vlan, efectivamente son diferentes.
 A continuación está el video explicativo del laboratorio.
 
 # Conclusiones y referencias.
+Nuggets, C. B. T. [cbtnuggets]. (2019, febrero 8). MicroNugget: How to Select Subnet Sizes for VLANs. Youtube. https://www.youtube.com/watch?v=ghohva2uEJA.
+
+Subnetting Examples. There are three types of subnetting examples I will show in this document: (s/f). Docplayer.net. Recuperado el 15 de octubre de 2022, de https://docplayer.net/6714465-Subnetting-examples-there-are-three-types-of-subnetting-examples-i-will-show-in-this-document.html.
+
+Networking Essentials. Module Group 5  https://lms.netacad.com/course/view.php?id=1383638
+
+Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
