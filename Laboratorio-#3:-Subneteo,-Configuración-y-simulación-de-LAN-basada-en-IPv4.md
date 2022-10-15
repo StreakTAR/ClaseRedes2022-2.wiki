@@ -26,7 +26,7 @@ Como podemos ver tenemos la topología fisica ya montada en el programa de simul
 
 
 # 2. Cableado estructurado y división de redes para 254 cliente.
-![LAB3-I2.png](https://i.postimg.cc/3rLnPrMk/LAB3-I2.png)
+![LAB3-I2.png](https://i.postimg.cc/t4bxzTp1/LAB3-I2.png)
 En la imágen adjunta podemos evidenciar el cableado estructurado en cisco packet tracer de la misma manera en la que se realizó en el workshop número 4.
 
 ## División de redes.
