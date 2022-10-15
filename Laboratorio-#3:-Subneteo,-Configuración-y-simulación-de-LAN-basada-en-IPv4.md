@@ -100,8 +100,7 @@ Aquí al probar con otras vlan, efectivamente son diferentes.
 A continuación está el video explicativo del laboratorio.
 
 # Conclusiones.
-Se evidencia el claro avance el curso al realizar los pasos de este laboratorio, puesto que pone a prueba los conocimientos adquiridos en antiguos workshops, laboratorios, y módulos de Networking Essentials de Netacad. 
-
+Se evidencia el claro avance el curso al realizar los pasos de este laboratorio, puesto que pone a prueba los conocimientos adquiridos en antiguos workshops, laboratorios, y módulos de Networking Essentials de Netacad. Como fué el caso al realizar las configuraciónes de switches y routers, configuración de vlans, división de subredes, o cada una de las verificaciónes.
 
 # Referencias.
 Nuggets, C. B. T. [cbtnuggets]. (2019, febrero 8). MicroNugget: How to Select Subnet Sizes for VLANs. Youtube. https://www.youtube.com/watch?v=ghohva2uEJA.
