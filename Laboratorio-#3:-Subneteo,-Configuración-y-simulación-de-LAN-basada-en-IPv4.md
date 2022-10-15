@@ -63,7 +63,9 @@ Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase
 # 7. Verificar configuración VLANs.
 Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
-¿Qué comando CISCO debe utilizar? Para verificar la creación u la configuración de VLANs, el comando que se utiliza es **show vlan**.
+¿Qué comando CISCO debe utilizar? 
+Para verificar la creación u la configuración de VLANs, el comando que se utiliza es **show vlan**.
+
 ![LAB3-I5.png](https://i.postimg.cc/76tZyJMs/LAB3-I5.png)
 
 # 8. Configurar interVLANs.
