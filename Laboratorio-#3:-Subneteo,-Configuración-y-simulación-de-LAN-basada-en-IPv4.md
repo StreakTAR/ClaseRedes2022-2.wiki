@@ -20,7 +20,7 @@ Los materiales que se implementaron para este laboratorio fueron:
 # 1. Montaje en Cisco.
 Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
 
-![LAB3-I1.png](https://i.postimg.cc/XJ6Qj0RM/LAB3-I1.png)
+![LAB3-I1.png](https://i.postimg.cc/TwfgY3HM/LAB3-I1.png)
 
 Como podemos ver tenemos la topología fisica ya montada en el programa de simulación cisco packet tracer, como se nos fue indicado en la guía, donde se usaron 9 Pc's, 3 Switch CISCO Serie 2960 y un Router cisco 2811.
 
