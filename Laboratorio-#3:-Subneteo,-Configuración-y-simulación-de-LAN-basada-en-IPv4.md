@@ -98,3 +98,5 @@ Aquí al probar con otras vlan, efectivamente son diferentes.
 
 # 12. Video.
 A continuación está el video explicativo del laboratorio.
+
+# Conclusiones y referencias.
