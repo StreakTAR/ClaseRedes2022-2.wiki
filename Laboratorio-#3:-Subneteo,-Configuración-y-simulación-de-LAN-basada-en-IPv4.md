@@ -84,11 +84,12 @@ Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿
 # 10. Verificación Telnet.
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
-##
-##
 
 # 11. Análisis gráfico.
-Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).
+Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer
+
+![LAB-I12.png](https://i.postimg.cc/HnFJqYqy/LAB-I12.png)
+![LAB3-I13.png](https://i.postimg.cc/sDpSkS2f/LAB3-I13.png)
 
 # 12. Video.
 A continuación está el video explicativo del laboratorio.
