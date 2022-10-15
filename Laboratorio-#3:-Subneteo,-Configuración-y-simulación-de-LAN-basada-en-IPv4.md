@@ -37,10 +37,7 @@ El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . E
 # 3. Tabla de la topología.
 Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura:
 
-![LAB3-I3.png](https://i.postimg.cc/DfY651MS/LAB3-I3.png)
-Una vez planteada la división en subredes, se construyo la tabla de direccionamiento de toda la topología de red.
-![LAB3-I3.png](https://i.postimg.cc/wvPjYkf3/LAB3-I3.png)
-
+![LAB3-I3.png](https://i.postimg.cc/Vk7XLwPd/LAB3-I3.png)
 
 # 4. Configuración Switches y Routers.
 Sé Realizo la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asignamos manualmente a cada una de las interfaces de red las direcciones IP de acuerdo a la tabla de direccionamiento construida en el paso tres. A continuación hay un enlace a un documento para los pasos de configuración.
