@@ -38,10 +38,8 @@ Una vez planteada la división en subredes, se construyo la tabla de direccionam
 
 
 # 4. Configuración Switches y Routers.
-Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asigne manualmente a cada una de las interfaces de red las direcciones IP de acuerdo a la tabla de direccionamiento construida en el paso anterior.
-
-##
-##
+Sé Realizo la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asignamos manualmente a cada una de las interfaces de red las direcciones IP de acuerdo a la tabla de direccionamiento construida en el paso tres. A continuación hay un enlace a un documento para los pasos de configuración.
+[https://we.tl/t-qELk54H6Xp](https://we.tl/t-qELk54H6Xp)
 
 # 5. Verificar Asignaciones de IP.
 Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
