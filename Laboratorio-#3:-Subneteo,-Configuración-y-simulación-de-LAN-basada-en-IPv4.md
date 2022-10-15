@@ -59,7 +59,9 @@ Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase
 
 # 8. Configurar interVLANs.
 ¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?
+
 ![LAB3-I6.png](https://i.postimg.cc/XJtcYqnL/LAB3-I6.png)
+
 El protocolo de encapsulamiento que se configuro fue el **dotlq** para cada subinterfaz, en donde se realizo en cinco subinterfaces como podemos ver, luego se deben crear primero en la interfaz fa0/1 que es la que conecta con los demás switchs.
 
 # 9. Verificar conexión entre PCs con misma VLAN.
