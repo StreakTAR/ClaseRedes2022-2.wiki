@@ -37,8 +37,7 @@ El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . E
 # 3. Tabla de la topología.
 Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura:
 
-![image](https://user-images.githubusercontent.com/98617073/195964994-4dcd569f-3c86-41f5-b2e2-5e20ce13b739.png)
-
+![LAB3-I3.png](https://i.postimg.cc/DfY651MS/LAB3-I3.png)
 Una vez planteada la división en subredes, se construyo la tabla de direccionamiento de toda la topología de red.
 ![LAB3-I3.png](https://i.postimg.cc/wvPjYkf3/LAB3-I3.png)
 
@@ -82,8 +81,8 @@ Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿
 ![LAB3-I8.png](https://i.postimg.cc/fRL4GWRy/LAB3-I8.png)
 
 # 10. Verificación Telnet.
-Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-
+Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? 
+![LAB3-I14.png](https://i.postimg.cc/fR11P6q0/LAB3-I14.png)
 
 # 11. Análisis gráfico.
 Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer
