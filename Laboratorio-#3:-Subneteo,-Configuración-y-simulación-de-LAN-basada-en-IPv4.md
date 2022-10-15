@@ -48,7 +48,9 @@ Sé Realizo la configuración básica de los switches y router CISCO de acuerdo 
 [https://we.tl/t-qELk54H6Xp](https://we.tl/t-qELk54H6Xp)
 
 # 5. Verificar Asignaciones de IP.
-¿Qué comando TCP/IP debe utilizar?
+Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+¿Qué comando TCP/IP debe utilizar? ipconfig.
+
 ![LAB3-I7.png](https://i.postimg.cc/MKyBRx7s/LAB3-I7.png)
 
 # 6. Crear y configurar VLANs.
