@@ -78,7 +78,8 @@ El protocolo de encapsulamiento que se configuro fue el **dotlq** para cada subi
 # 9. Verificar conexión entre PCs con misma VLAN.
 Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.
 
-![LAB3-I8.png](https://i.postimg.cc/fRL4GWRy/LAB3-I8.png)
+![image](https://user-images.githubusercontent.com/98617073/195968378-c433c519-61a3-4df4-a666-7273093c567e.png)
+
 
 # 10. Verificación Telnet.
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? 
