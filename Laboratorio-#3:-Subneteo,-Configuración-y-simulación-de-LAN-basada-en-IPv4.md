@@ -54,10 +54,8 @@ Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase
 ##
 
 # 7. Verificar configuración VLANs.
-Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
-
-##
-##
+¿Qué comando CISCO debe utilizar? El comando que se utiliza es **show vlan**.
+![LAB3-I5.png](https://i.postimg.cc/76tZyJMs/LAB3-I5.png)
 
 # 8. Configurar interVLANs.
 Configure la comunicación interVLANs en la topología de red. ¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?
