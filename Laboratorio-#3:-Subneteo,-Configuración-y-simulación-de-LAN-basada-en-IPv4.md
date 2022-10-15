@@ -49,6 +49,7 @@ Sé Realizo la configuración básica de los switches y router CISCO de acuerdo 
 
 # 5. Verificar Asignaciones de IP.
 Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
 ¿Qué comando TCP/IP debe utilizar? ipconfig.
 
 ![LAB3-I7.png](https://i.postimg.cc/MKyBRx7s/LAB3-I7.png)
@@ -60,10 +61,13 @@ Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase
 ##
 
 # 7. Verificar configuración VLANs.
-¿Qué comando CISCO debe utilizar? El comando que se utiliza es **show vlan**.
+Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+
+¿Qué comando CISCO debe utilizar? Para verificar la creación u la configuración de VLANs, el comando que se utiliza es **show vlan**.
 ![LAB3-I5.png](https://i.postimg.cc/76tZyJMs/LAB3-I5.png)
 
 # 8. Configurar interVLANs.
+
 ¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?
 
 ![LAB3-I6.png](https://i.postimg.cc/XJtcYqnL/LAB3-I6.png)
