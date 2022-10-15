@@ -26,10 +26,8 @@ Como podemos ver tenemos la topología fisica ya montada en el programa de simul
 
 
 # 2. Cableado estructurado y división de redes para 254 cliente.
-El administrador de red dispone el espacio de direcciones IP 190.30+X.0.0/16 (donde X es su número de grupo de trabajo. Revisar la sección de Anexo del LA#2). El administrador le pide a Ud. y a su equipo plantear una propuesta de división de redes para las subredes presentadas en la topología de red (Figura 1), teniendo en cuenta la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
-
 ![LAB3-I2.png](https://i.postimg.cc/3rLnPrMk/LAB3-I2.png)
-Aquí tenemos elaborado el cableado estructurado en cisco packet tracer tal cual, como se realizo en el workshop número 4.
+En la imágen adjunta podemos evidenciar el cableado estructurado en cisco packet tracer de la misma manera en la que se realizó en el workshop número 4.
 
 ## División de redes.
 El administrador de red dispone el espacio de direcciones IP 190.30+9.0.0/16 . El administrador nos pide plantear una propuesta de división de redes para las subredes presentadas en la topología de red, teniendo en cuenta la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes, dado esto se realiza el siguiente subneteo:
