@@ -89,7 +89,10 @@ Verifique que sea posible hacer Telnet desde un PC a los demás switches y al ro
 Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer
 
 ![LAB-I12.png](https://i.postimg.cc/HnFJqYqy/LAB-I12.png)
+Como podemos ver en las mismas vlan hay conexión
 ![LAB3-I13.png](https://i.postimg.cc/sDpSkS2f/LAB3-I13.png)
+Aquí al probar con otras vlan, efectivamente son diferentes.
+
 
 # 12. Video.
 A continuación está el video explicativo del laboratorio.
