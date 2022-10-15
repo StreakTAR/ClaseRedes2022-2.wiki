@@ -24,7 +24,7 @@ Como podemos ver tenemos la topología fisica ya montada en cisco packet tracer,
 
 
 # 2. Cableado estructurado y división de redes para 254 cliente.
-![LAB3-I2.png](https://i.postimg.cc/TYm2Dg1v/LAB3-I2.png)
+![LAB3-I2.png](https://i.postimg.cc/3rLnPrMk/LAB3-I2.png)
 Aquí tenemos elaborado el cableado estructurado en cisco packet tracer tal cual, como se realizo en el workshop número 4.
 
 ## División de redes.
@@ -58,7 +58,8 @@ Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase
 ![LAB3-I5.png](https://i.postimg.cc/76tZyJMs/LAB3-I5.png)
 
 # 8. Configurar interVLANs.
-Configure la comunicación interVLANs en la topología de red. ¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?
+¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?
+![LAB3-I6.png](https://i.postimg.cc/XJtcYqnL/LAB3-I6.png)]
 
 ##
 ##
