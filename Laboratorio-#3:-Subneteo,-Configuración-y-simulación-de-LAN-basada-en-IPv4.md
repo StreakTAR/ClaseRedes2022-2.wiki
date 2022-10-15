@@ -77,6 +77,8 @@ Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿
 
 ![image](https://user-images.githubusercontent.com/98617073/195968378-c433c519-61a3-4df4-a666-7273093c567e.png)
 
+Si tienen conectividad con su puerta de enlace ya que estos pertenecen a la misma vlan, gracias a su numero de ip se puede realizar la conectividad, por lo tanto no pueden existir conectividad entre pc's pertenecientes a vlan distintas ya que cada una está dirigida a cada trabajo que se dio en la tabla.
+
 
 # 10. Verificación Telnet.
 Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? 
