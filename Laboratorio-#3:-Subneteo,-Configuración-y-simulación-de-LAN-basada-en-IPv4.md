@@ -58,13 +58,12 @@ Así como la imagen se encuentra del mismo modo en la tabla del punto 3.
 # 6. Crear y configurar VLANs.
 Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 1.
 
-##
-##
+![LAB3-I9.png](https://i.postimg.cc/8cmssR9T/LAB3-I9.png)
+![LAB3-I10.png](https://i.postimg.cc/0QZLQrnL/LAB3-I10.png)
+![LAB3-I11.png](https://i.postimg.cc/fRXpd857/LAB3-I11.png)
 
 # 7. Verificar configuración VLANs.
-Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
-
-¿Qué comando CISCO debe utilizar? 
+Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar?
 Para verificar la creación u la configuración de VLANs, el comando que se utiliza es **show vlan**.
 
 ![LAB3-I5.png](https://i.postimg.cc/76tZyJMs/LAB3-I5.png)
