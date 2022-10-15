@@ -106,4 +106,4 @@ Subnetting Examples. There are three types of subnetting examples I will show in
 
 Networking Essentials. Module Group 5  https://lms.netacad.com/course/view.php?id=1383638
 
-Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
+Juan M. Aranda. Cisco Switch - Basic configuration.
