@@ -99,7 +99,7 @@ Aquí al probar con otras vlan, efectivamente son diferentes.
 # 12. Video.
 A continuación está el video explicativo del laboratorio.
 <BR><BR>
-https://youtu.be/9-nhjo4Wy6M
+https://youtu.be/i3tvRE4PQs8
 # Conclusiones.
 Se evidencia el claro avance el curso al realizar los pasos de este laboratorio, puesto que pone a prueba los conocimientos adquiridos en antiguos workshops, laboratorios, y módulos de Networking Essentials de Netacad. Como fué el caso al realizar las configuraciónes de switches y routers, configuración de vlans, división de subredes, o cada una de las verificaciónes.
 
