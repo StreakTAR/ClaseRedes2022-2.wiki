@@ -1,3 +1,76 @@
 Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Packet Tracer.
+-----------------------------------------------------------------------------
+# 1. Comunicacion entre usuarios (misma VLAN)
+Comunicación entre los usuarios de la misma VLAN en la red “Campus”.
 
-# Comunicación entre los usuarios de la misma VLAN en la red “Campus”.
+##
+##
+
+
+# 2. Comunicacion entre usuarios (distinta VLAN).
+Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
+
+##
+##
+
+
+# 3. Soportar el protocolo PVRST.
+Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
+
+##
+##
+
+
+# 4. Enrutamiento RIPv2 en routers.
+Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
+
+##
+##
+
+
+# 5. Configurar las direcciones IP.
+Las direcciones IP de las interfaces de red de los nodos terminales deben ser configuradas de forma dinámica utilizando el protocolo DHCP, exceptuando las interfaces seriales de los routers, las cuales se asignan de forma manual. Para las redes “Campus”, Servidores y enlaces WAN, se debe realizar el Subneteo teniendo en cuenta los espacios de direccionamiento presentadas a continuación:
+
+## a. Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
+![image](https://user-images.githubusercontent.com/98617073/197635524-85fe4159-0440-454f-8cfd-1f3294c55f76.png)
+
+## b. WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
+
+## c. LAN de servidores: 209.175.100+X.0/24. Considere que la LAN requiere 30 clientes.
+
+
+# 6. (((((=)))))))) no se que ponerr(((///(/&($%&/()=
+Para la LAN Mi casa “Inteligente”, considere la información de red de la Tabla 2 (no realizar Subneteo). Para las VLANs en la WLAN “Oficinas” considere los espacios de direcciones VLAN 5: 192.168.5+X.0/24 y VLAN 200: 192.168.200+X.0/24. Adicionalmente, tenga en cuenta la información de red de la Tabla 3 (no realizar Subneteo).
+![image](https://user-images.githubusercontent.com/98617073/197635981-655335ec-adf5-481c-96fe-deb396ceb0a1.png)
+
+##
+##
+
+
+# 7. Acceso a la página web personalizada.
+Todos los usuarios, de todas las redes (i.e., “Campus”, Mi casa “inteligente”, “Oficinas”), deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente formato: Iniciales_nombres_estudiantes.net (e.g., jmalk.net).
+
+##
+##
+
+
+# 8. Acceso a interfaz de internet de las cosas.
+Los nodos terminales, tipo smartphone y Laptop, deben tener también acceso a la interfaz gráfica de gestión de los dispositivos de Internet de las Cosas que se incluyen en “Mi Casa “Inteligente”.
+
+##
+##
+
+
+# 9. Script basado en socket TCP.
+Los PCs de la red “Campus” deben correr un script cliente basado en socket TCP y conectarse con el servidor socket-TCP corriendo en el Servidor Web. El script lo puede desarrollar en el lenguaje de programación de su preferencia y disponible en Cisco Packet Tracer (Hint. Pestaña “Programming”).
+
+##
+##
+
+
+# 10. Documentación de dispositivos.
+Documentar las configuraciones de todos los dispositivos de red en un archivo .txt (Hint. show running-config) y construya la tabla de direccionamiento de toda la topología de red (ejemplo Tabla 3).
+![image](https://user-images.githubusercontent.com/98617073/197637456-135c3b7e-3b30-42f4-989a-175fb6ef7b29.png)
+
+##
+##
