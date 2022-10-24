@@ -1,3 +1,4 @@
+#
 Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Packet Tracer.
 -----------------------------------------------------------------------------
 # 1. Comunicacion entre usuarios (misma VLAN)
@@ -31,12 +32,15 @@ Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 # 5. Configurar las direcciones IP.
 Las direcciones IP de las interfaces de red de los nodos terminales deben ser configuradas de forma dinámica utilizando el protocolo DHCP, exceptuando las interfaces seriales de los routers, las cuales se asignan de forma manual. Para las redes “Campus”, Servidores y enlaces WAN, se debe realizar el Subneteo teniendo en cuenta los espacios de direccionamiento presentadas a continuación:
 
-## a. Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
+## A. Campus.
+Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
 ![image](https://user-images.githubusercontent.com/98617073/197635524-85fe4159-0440-454f-8cfd-1f3294c55f76.png)
 
-## b. WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
+## B. WAN.
+WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
 
-## c. LAN de servidores: 209.175.100+X.0/24. Considere que la LAN requiere 30 clientes.
+## C. LAN de servidores.
+LAN de servidores: 209.175.100+X.0/24. Considere que la LAN requiere 30 clientes.
 
 
 # 6. (((((=)))))))) no se que ponerr(((///(/&($%&/()=
