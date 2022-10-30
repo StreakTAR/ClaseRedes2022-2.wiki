@@ -1,10 +1,25 @@
 # Inicio.
-Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Packet Tracer.
+Este proyecto final busca que nosotros como estudiantes pongamos en práctica todos los conceptos adquiridos durante la asignatura y fortalezcamos las habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Cisco Packet Tracer.
 
-Se requiere configurar e implementar la topología de red mostrada en la Figura 1. 
+#Metodología Switches 2960
+
+Para este proyecto se implemento la topología que se nos fue asignada en la guía.
 ![PROF-I1.png](https://i.postimg.cc/8cC4FPnM/PROF-I1.png)
-# 1. Comunicacion entre usuarios (misma VLAN)
-Comunicación entre los usuarios de la misma VLAN en la red “Campus”.
+Los equipos que fueron requeridos para el montaje de está topología fueron los siguientes:
+* Equipos de IoT
+* Router 2811
+* Cloud PT
+* Server
+* HomeGateway
+* Cable Modem
+* PC
+* Laptop
+* SmartPhone
+
+
+
+
+
 
 ##
 ##
