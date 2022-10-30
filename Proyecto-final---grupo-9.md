@@ -1,7 +1,7 @@
 # Inicio.
 Este proyecto final busca que nosotros como estudiantes pongamos en práctica todos los conceptos adquiridos durante la asignatura y fortalezcamos las habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Cisco Packet Tracer.
 
-#Metodología Switches 2960
+#Metodología 
 
 Para este proyecto se implemento la topología que se nos fue asignada en la guía.
 ![PROF-I1.png](https://i.postimg.cc/8cC4FPnM/PROF-I1.png)
@@ -9,6 +9,7 @@ Los equipos que fueron requeridos para el montaje de está topología fueron los
 * Equipos de IoT
 * Router 2811
 * Cloud PT
+* Switches 2960
 * Server
 * HomeGateway
 * Cable Modem
