@@ -25,11 +25,13 @@ Los equipos que fueron requeridos para el montaje de está topología fueron los
 ##
 ##
 
+![image](https://user-images.githubusercontent.com/98617073/199006176-41979b5a-9eb7-4c72-ae49-5319fd6ebd14.png)
+
+
 # 1. Comunicacion entre usuarios (misma VLAN).
 Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
 
-##
-##
+![image](https://user-images.githubusercontent.com/98617073/199006342-f283a6ac-4fb6-4390-a500-c33fe49f5ce1.png)##
 
 # 2. Comunicacion entre usuarios (distinta VLAN).
 Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
@@ -53,10 +55,6 @@ Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 
 ![image](https://user-images.githubusercontent.com/98617073/199004006-307378d0-f2c2-495c-8ee2-14f34a393467.png)
 Lo que prosigue es escribir la dirección de Fast Ethernet, después de donde dice Network, teniendo en cuenta que las conecciónes sean routers o switches.
-
-##
-##
-
 
 # 5. Configurar las direcciones IP.
 Para todos los pc's se utilizó el protocolo DHCP, en el servidor que tenemos designado en la parte superior, en este cada computador pertenece a una vlan especifica, con estos protocolos implementados para conexión DHCP se le otorgará a cada Pc.
@@ -97,8 +95,12 @@ Los nodos terminales, tipo smartphone y Laptop, deben tener también acceso a la
 # 9. Script basado en socket TCP.
 Los PCs de la red “Campus” deben correr un script cliente basado en socket TCP y conectarse con el servidor socket-TCP corriendo en el Servidor Web. El script lo puede desarrollar en el lenguaje de programación de su preferencia y disponible en Cisco Packet Tracer (Hint. Pestaña “Programming”).
 
-##
-##
+
+Server
+![image](https://user-images.githubusercontent.com/98617073/199005751-0ffa04b7-2757-4124-8cd5-a84674fc0720.png)##
+
+Cliente
+![image](https://user-images.githubusercontent.com/98617073/199005929-bc2f7784-47f0-4c4f-979f-fe788d2b2ca8.png)
 
 
 # 10. Documentación de dispositivos.
