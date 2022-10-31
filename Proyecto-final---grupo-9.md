@@ -44,6 +44,10 @@ Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en 
 
 Con este protocolo se confirma que, con este protocolo se deshabilito las rutas laterales, para encontrar la mejor ruta que según el protocolo es la ruta central.
 
+![image](https://user-images.githubusercontent.com/98617073/199003357-a3115fac-db98-4457-8028-dab4dbb8d043.png)
+Como se puede ver en la imágen, aquí de activa el modo, lo que prosigue es asignar las VLANs y hacer lo mismo en cada switch.
+
+
 # 4. Enrutamiento RIPv2 en routers.
 Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 
