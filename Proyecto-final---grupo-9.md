@@ -98,15 +98,13 @@ Para la LAN Mi casa “Inteligente”, considere la información de red de la Ta
 # 7. Acceso a la página web personalizada.
 Todos los usuarios, de todas las redes (i.e., “Campus”, Mi casa “inteligente”, “Oficinas”), deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente formato: Iniciales_nombres_estudiantes.net (e.g., jmalk.net).
 
-##
-##
+![WhatsApp Image 2022-10-31 at 9 41 06 AM](https://user-images.githubusercontent.com/98617073/199035138-5a6a3825-0031-4fa0-a214-905ee39651eb.jpeg)
 
 
 # 8. Acceso a interfaz de internet de las cosas.
 Los nodos terminales, tipo smartphone y Laptop, deben tener también acceso a la interfaz gráfica de gestión de los dispositivos de Internet de las Cosas que se incluyen en “Mi Casa “Inteligente”.
 
-##
-##
+![WhatsApp Image 2022-10-31 at 9 42 24 AM](https://user-images.githubusercontent.com/98617073/199035400-6f67a139-6c0d-4483-98fc-d4ec715fef39.jpeg)
 
 
 # 9. Script basado en socket TCP.
