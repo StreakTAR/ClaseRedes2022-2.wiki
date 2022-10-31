@@ -90,8 +90,9 @@ LAN de servidores: 209.175.100+X.0/24. Considere que la LAN requiere 30 clientes
 Para la LAN Mi casa “Inteligente”, considere la información de red de la Tabla 2 (no realizar Subneteo). Para las VLANs en la WLAN “Oficinas” considere los espacios de direcciones VLAN 5: 192.168.5+X.0/24 y VLAN 200: 192.168.200+X.0/24. Adicionalmente, tenga en cuenta la información de red de la Tabla 3 (no realizar Subneteo).
 ![image](https://user-images.githubusercontent.com/98617073/197635981-655335ec-adf5-481c-96fe-deb396ceb0a1.png)
 
-##
-##
+![WhatsApp Image 2022-10-31 at 9 07 52 AM](https://user-images.githubusercontent.com/98617073/199028225-49051270-f01e-43a5-9dcc-47a07b919a6b.jpeg)
+![WhatsApp Image 2022-10-31 at 9 07 52 AM (1)](https://user-images.githubusercontent.com/98617073/199028281-331e04f9-e0df-4868-be78-9707dc9a7fb7.jpeg)
+
 
 
 # 7. Acceso a la página web personalizada.
