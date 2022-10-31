@@ -38,7 +38,7 @@ Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en 
 
 ##
 ##
-
+Con este protocolo se confirma que, con este protocolo se deshabilito las rutas laterales, para encontrar la mejor ruta que según el protocolo es la ruta central.
 
 # 4. Enrutamiento RIPv2 en routers.
 Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
@@ -48,7 +48,7 @@ Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 
 
 # 5. Configurar las direcciones IP.
-Las direcciones IP de las interfaces de red de los nodos terminales deben ser configuradas de forma dinámica utilizando el protocolo DHCP, exceptuando las interfaces seriales de los routers, las cuales se asignan de forma manual. Para las redes “Campus”, Servidores y enlaces WAN, se debe realizar el Subneteo teniendo en cuenta los espacios de direccionamiento presentadas a continuación:
+Para todos los pc's se utilizó el protocolo DHCP, en el servidor que tenemos designado en la parte superior, en este cada computador pertenece a una vlan especifica, con estos protocolos implementados para conexión DHCP se le otorgará a cada Pc.
 
 ## A. Campus.
 Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
