@@ -25,7 +25,7 @@ Los equipos que fueron requeridos para el montaje de está topología fueron los
 ##
 ##
 
-![image](https://user-images.githubusercontent.com/98617073/199006176-41979b5a-9eb7-4c72-ae49-5319fd6ebd14.png)
+
 
 
 # 1. Comunicacion entre usuarios (misma VLAN).
@@ -62,6 +62,11 @@ Para todos los pc's se utilizó el protocolo DHCP, en el servidor que tenemos de
 ## A. Campus.
 Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
 ![image](https://user-images.githubusercontent.com/98617073/197635524-85fe4159-0440-454f-8cfd-1f3294c55f76.png)
+
+
+![image](https://user-images.githubusercontent.com/98617073/199006176-41979b5a-9eb7-4c72-ae49-5319fd6ebd14.png)
+
+
 
 ## B. WAN.
 WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
