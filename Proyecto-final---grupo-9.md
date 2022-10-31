@@ -110,12 +110,8 @@ Los nodos terminales, tipo smartphone y Laptop, deben tener también acceso a la
 # 9. Script basado en socket TCP.
 Los PCs de la red “Campus” deben correr un script cliente basado en socket TCP y conectarse con el servidor socket-TCP corriendo en el Servidor Web. El script lo puede desarrollar en el lenguaje de programación de su preferencia y disponible en Cisco Packet Tracer (Hint. Pestaña “Programming”).
 
-
-Server
-![image](https://user-images.githubusercontent.com/98617073/199005751-0ffa04b7-2757-4124-8cd5-a84674fc0720.png)
-
-Cliente
-![image](https://user-images.githubusercontent.com/98617073/199005929-bc2f7784-47f0-4c4f-979f-fe788d2b2ca8.png)
+![WhatsApp Image 2022-10-31 at 9 47 18 AM](https://user-images.githubusercontent.com/98617073/199036630-bb7aa3d4-59cc-46b4-9011-c24240622341.jpeg)
+![WhatsApp Image 2022-10-31 at 9 47 45 AM](https://user-images.githubusercontent.com/98617073/199036716-6521b583-59fb-4a00-bc7a-85d3327e7f84.jpeg)
 
 
 # 10. Documentación de dispositivos.
