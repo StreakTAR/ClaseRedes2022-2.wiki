@@ -75,7 +75,7 @@ WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
 LAN de servidores: 209.175.100+X.0/24. Considere que la LAN requiere 30 clientes.
 
 
-# 6. (((((=)))))))) no se que ponerr(((///(/&($%&/()=
+# 6. Para la LAN Mi casa “Inteligente”.
 Para la LAN Mi casa “Inteligente”, considere la información de red de la Tabla 2 (no realizar Subneteo). Para las VLANs en la WLAN “Oficinas” considere los espacios de direcciones VLAN 5: 192.168.5+X.0/24 y VLAN 200: 192.168.200+X.0/24. Adicionalmente, tenga en cuenta la información de red de la Tabla 3 (no realizar Subneteo).
 ![image](https://user-images.githubusercontent.com/98617073/197635981-655335ec-adf5-481c-96fe-deb396ceb0a1.png)
 
