@@ -35,9 +35,8 @@ Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “
 
 # 3. Soportar el protocolo PVRST.
 Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
+![PROF-I2.png](https://i.postimg.cc/Wbsd3WJR/PROF-I2.png)]
 
-##
-##
 Con este protocolo se confirma que, con este protocolo se deshabilito las rutas laterales, para encontrar la mejor ruta que según el protocolo es la ruta central.
 
 # 4. Enrutamiento RIPv2 en routers.
