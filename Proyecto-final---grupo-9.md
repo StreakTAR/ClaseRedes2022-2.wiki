@@ -51,6 +51,9 @@ Como se puede ver en la imágen, aquí de activa el modo, lo que prosigue es asi
 # 4. Enrutamiento RIPv2 en routers.
 Soportar el enrutamiento RIPv2 en las interfaces de routers requeridos.
 
+![image](https://user-images.githubusercontent.com/98617073/199004006-307378d0-f2c2-495c-8ee2-14f34a393467.png)
+Lo que prosigue es escribir la dirección de Fast Ethernet, después de donde dice Network, teniendo en cuenta que las conecciónes sean routers o switches.
+
 ##
 ##
 
