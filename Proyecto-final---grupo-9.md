@@ -35,10 +35,9 @@ Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “
 
 # 2. Comunicacion entre usuarios (distinta VLAN).
 Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
-
-##
-##
-
+![WhatsApp Image 2022-10-31 at 8 01 14 AM](https://user-images.githubusercontent.com/98617073/199023679-4e9362e3-aea9-4fb2-8446-7d95e01407d2.jpeg)
+![WhatsApp Image 2022-10-31 at 8 01 51 AM](https://user-images.githubusercontent.com/98617073/199023705-a09223ff-7e13-425b-a206-18dd7b8e15ac.jpeg)
+![WhatsApp Image 2022-10-31 at 8 01 52 AM](https://user-images.githubusercontent.com/98617073/199023735-b82e5678-de78-4bbf-a607-84ccf2ef6224.jpeg)
 
 # 3. Soportar el protocolo PVRST.
 Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en las LANs.
