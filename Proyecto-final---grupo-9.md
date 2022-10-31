@@ -31,7 +31,7 @@ Los equipos que fueron requeridos para el montaje de está topología fueron los
 # 1. Comunicacion entre usuarios (misma VLAN).
 Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
 
-![image](https://user-images.githubusercontent.com/98617073/199006342-f283a6ac-4fb6-4390-a500-c33fe49f5ce1.png)##
+![image](https://user-images.githubusercontent.com/98617073/199006342-f283a6ac-4fb6-4390-a500-c33fe49f5ce1.png)
 
 # 2. Comunicacion entre usuarios (distinta VLAN).
 Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus”.
