@@ -114,7 +114,7 @@ Los PCs de la red “Campus” deben correr un script cliente basado en socket T
 
 
 Server
-![image](https://user-images.githubusercontent.com/98617073/199005751-0ffa04b7-2757-4124-8cd5-a84674fc0720.png)##
+![image](https://user-images.githubusercontent.com/98617073/199005751-0ffa04b7-2757-4124-8cd5-a84674fc0720.png)
 
 Cliente
 ![image](https://user-images.githubusercontent.com/98617073/199005929-bc2f7784-47f0-4c4f-979f-fe788d2b2ca8.png)
