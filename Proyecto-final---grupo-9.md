@@ -44,14 +44,17 @@ Soportar el protocolo PVRST (Per VLAN Rapid Spanning Tree) y 802.1Q trunking en 
 ![PROF-I2.png](https://i.postimg.cc/Wbsd3WJR/PROF-I2.png)]
 
 Con este protocolo se confirma que, con este protocolo se deshabilito las rutas laterales, para encontrar la mejor ruta que según el protocolo es la ruta central.
+
 Router 1
 
 ![WhatsApp Image 2022-10-31 at 8 51 03 AM](https://user-images.githubusercontent.com/98617073/199024422-5e5de123-6297-4b58-ab06-f6c10477e33a.jpeg)
 
 Router 0
+
 ![WhatsApp Image 2022-10-31 at 8 51 04 AM](https://user-images.githubusercontent.com/98617073/199024456-39dc33d6-4d10-4baf-a3cd-e69530b2f272.jpeg)
 
 Router 2
+
 ![WhatsApp Image 2022-10-31 at 8 51 04 AM (1)](https://user-images.githubusercontent.com/98617073/199024483-5a075414-4756-4309-9111-6e81b2d5f0a8.jpeg)
 
 
