@@ -128,4 +128,4 @@ Documentar las configuraciones de todos los dispositivos de red en un archivo .t
 
 ##
 # Video
-https://youtu.be/eCwIB0UhcZw
+https://www.youtube.com/watch?v=dfu5NTRU7Cg
