@@ -127,4 +127,5 @@ Documentar las configuraciones de todos los dispositivos de red en un archivo .t
 ![image](https://user-images.githubusercontent.com/98617073/197637456-135c3b7e-3b30-42f4-989a-175fb6ef7b29.png)
 
 ##
-##
+# Video
+https://youtu.be/eCwIB0UhcZw
